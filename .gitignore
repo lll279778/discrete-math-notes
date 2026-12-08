@@ -1,0 +1,20 @@
+# 教材与 PDF（体积大、版权不明）
+*.pdf
+
+# 本地备份
+*.bak
+*.tmp
+*.swp
+
+# Obsidian 工作区与缓存（不同设备会冲突）
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/cache/
+
+# 回收站
+.trash/
+
+# 系统文件
+Thumbs.db
+.DS_Store
+desktop.ini
