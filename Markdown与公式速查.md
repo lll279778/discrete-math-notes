@@ -1,10 +1,10 @@
 ---
-tags: [速查, Markdown, 离散数学]
+tags:
 ---
 
 # Markdown 与公式速查
 
-> 记数学笔记够用的语法集合。忘了直接回来翻。相关索引：[[群论 MOC]]
+> 记数学笔记够用的语法集合。忘了直接回来翻。相关索引
 
 ## 一、基础语法
 
@@ -88,7 +88,52 @@ $$
 | 等价/蕴含 | `\iff`、`\Rightarrow`、`\Leftrightarrow`             |     |                           |
 | 子群    | `H \le G`                                          |     |                           |
 
-## 五、群论常用写法
+## 五、希腊字母
+
+小写除 omicron（与拉丁字母 o 同形）外都有命令；大写只有一部分有独立命令（首字母大写），和拉丁字母同形的直接写拉丁字母。
+
+| 名称 | 小写 | 大写 | 小写 LaTeX | 大写 LaTeX |
+|------|------|------|------------|------------|
+| alpha | $\alpha$ | $A$ | `\alpha` | 直接写 `A` |
+| beta | $\beta$ | $B$ | `\beta` | 直接写 `B` |
+| gamma | $\gamma$ | $\Gamma$ | `\gamma` | `\Gamma` |
+| delta | $\delta$ | $\Delta$ | `\delta` | `\Delta` |
+| epsilon | $\epsilon$ | $E$ | `\epsilon` | 直接写 `E` |
+| zeta | $\zeta$ | $Z$ | `\zeta` | 直接写 `Z` |
+| eta | $\eta$ | $H$ | `\eta` | 直接写 `H` |
+| theta | $\theta$ | $\Theta$ | `\theta` | `\Theta` |
+| iota | $\iota$ | $I$ | `\iota` | 直接写 `I` |
+| kappa | $\kappa$ | $K$ | `\kappa` | 直接写 `K` |
+| lambda | $\lambda$ | $\Lambda$ | `\lambda` | `\Lambda` |
+| mu | $\mu$ | $M$ | `\mu` | 直接写 `M` |
+| nu | $\nu$ | $N$ | `\nu` | 直接写 `N` |
+| xi | $\xi$ | $\Xi$ | `\xi` | `\Xi` |
+| omicron | $o$ | $O$ | 直接写 `o` | 直接写 `O` |
+| pi | $\pi$ | $\Pi$ | `\pi` | `\Pi` |
+| rho | $\rho$ | $P$ | `\rho` | 直接写 `P` |
+| sigma | $\sigma$ | $\Sigma$ | `\sigma` | `\Sigma` |
+| tau | $\tau$ | $T$ | `\tau` | 直接写 `T` |
+| upsilon | $\upsilon$ | $\Upsilon$ | `\upsilon` | `\Upsilon` |
+| phi | $\phi$ | $\Phi$ | `\phi` | `\Phi` |
+| chi | $\chi$ | $X$ | `\chi` | 直接写 `X` |
+| psi | $\psi$ | $\Psi$ | `\psi` | `\Psi` |
+| omega | $\omega$ | $\Omega$ | `\omega` | `\Omega` |
+
+常用变体（同一字母的另一种字形）：
+
+| 符号 | LaTeX | 常见用途 |
+|------|-------|----------|
+| $\varepsilon$ | `\varepsilon` | 单位元；`\epsilon` 是另一种字形 |
+| $\varphi$ | `\varphi` | 同态映射；`\phi` 是另一种字形 |
+| $\vartheta$ | `\vartheta` | theta 的变体 |
+| $\varrho$ | `\varrho` | rho 的变体 |
+| $\varsigma$ | `\varsigma` | 词尾 sigma |
+| $\varpi$ | `\varpi` | pi 的变体 |
+| $\varkappa$ | `\varkappa` | kappa 的变体 |
+
+写法示例：`$\varphi: G \to G'$`、`$\varepsilon \in G$`、`$\sigma \tau = \iota$`（置换的复合）。
+
+## 六、群论常用写法
 
 ```latex
 子群：      H \le G
@@ -119,7 +164,7 @@ x^2, & x \ge 0 \\
 $$
 ```
 
-## 六、排版习惯
+## 七、排版习惯
 
 - 短符号（H ≤ G、a⁻¹）用行内 `$...$`；长推导用块级 `$$...$$`，别整段证明都用块级，排版会散。
 - 定义、定理、易错点用 callout 固定样式，复习时一眼能扫到。

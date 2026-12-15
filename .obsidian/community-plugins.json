@@ -1,5 +1,8 @@
 [
   "obsidian-latex-suite",
   "templater-obsidian",
-  "dataview"
+  "dataview",
+  "obsidian-git",
+  "calendar",
+  "tasknotes"
 ]

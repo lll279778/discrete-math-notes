@@ -1,22 +1,30 @@
 {
-  "collapse-filter": false,
-  "search": "",
+  "collapse-filter": true,
+  "search": "-path:\"块引用索引\" -path:\"学习进度\" -path:\"Markdown与公式速查\" -path:\"插件使用说明\" -path:模板  ",
   "showTags": false,
   "showAttachments": false,
   "hideUnresolved": false,
   "showOrphans": true,
-  "collapse-color-groups": false,
-  "colorGroups": [],
-  "collapse-display": false,
+  "collapse-color-groups": true,
+  "colorGroups": [
+    {
+      "query": "file:",
+      "color": {
+        "a": 1,
+        "rgb": 8151780
+      }
+    }
+  ],
+  "collapse-display": true,
   "showArrow": true,
   "textFadeMultiplier": 0,
-  "nodeSizeMultiplier": 1.99163662187261,
-  "lineSizeMultiplier": 2.33398885611275,
-  "collapse-forces": false,
-  "centerStrength": 0.518713248970312,
-  "repelStrength": 9.95848355730362,
+  "nodeSizeMultiplier": 1.21378236643723,
+  "lineSizeMultiplier": 2.73844094832295,
+  "collapse-forces": true,
+  "centerStrength": 0,
+  "repelStrength": 16.6938260270829,
   "linkStrength": 1,
-  "linkDistance": 256,
-  "scale": 1.4019828977760989,
-  "close": false
+  "linkDistance": 373,
+  "scale": 1.1316624722801598,
+  "close": true
 }
