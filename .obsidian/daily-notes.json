@@ -1,0 +1,6 @@
+{
+  "folder": "每日笔记",
+  "format": "YYYY-MM-DD",
+  "template": "模板/每日笔记模板.md",
+  "autorun": false
+}
